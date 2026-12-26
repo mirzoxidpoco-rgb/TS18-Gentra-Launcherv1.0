@@ -1,0 +1,1 @@
+APK yig'ish: bu papkani GitHub repo ga yuklang -> Actions -> Build APK -> Run workflow -> tugagach Gentra-Launcher-APK artifact ni yuklab oling, ichida app-debug.apk bor. Telefonda o'rnating, Home tugmasida Gentra Launcher ni tanlang. OBD2: ELM327 ni avval Bluetooth sozlamada juftlang (1234/0000).
